@@ -2886,3 +2886,17 @@ TypeError: AsyncModels.generate_content() got an unexpected keyword argument 're
 2026-11-06 09:40:39,073 - [INFO] - search_engine.py - Retrieving context fragments from document collection: test
 2026-11-06 09:40:39,085 - [INFO] - models.py - AFC is enabled with max remote calls: 10.
 2026-11-06 09:40:42,179 - [INFO] - search_engine.py - Caching new query-response set in 'answer_cache' collection.
+2026-11-22 15:00:33,139 - [INFO] - vector_store.py - Embedding and storing fresh 8 chunks...
+2026-11-22 15:00:34,742 - [INFO] - _client.py - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-22 15:00:35,758 - [INFO] - _client.py - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-22 15:00:36,474 - [INFO] - _client.py - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-22 15:00:37,240 - [INFO] - _client.py - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-22 15:00:37,858 - [INFO] - _client.py - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-22 15:00:38,530 - [INFO] - _client.py - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-22 15:00:39,486 - [INFO] - _client.py - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-22 15:00:40,126 - [INFO] - _client.py - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-22 15:00:40,557 - [INFO] - vector_store.py - Successfully stored 8 chunks in the vector database.
+2026-11-22 15:02:48,697 - [INFO] - search_engine.py - Cache Miss: No matching records found in cache index.
+2026-11-22 15:02:48,697 - [INFO] - search_engine.py - Retrieving context fragments from document collection: collect
+2026-11-22 15:02:48,931 - [INFO] - models.py - AFC is enabled with max remote calls: 10.
+2026-11-22 15:02:50,433 - [INFO] - search_engine.py - Caching new query-response set in 'answer_cache' collection.

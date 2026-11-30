@@ -1,0 +1,94 @@
+id,question,expected_answer,model_answer,correct,retrieved_pages,page_hit,failure_type,source_file,page,type,seconds
+1,Which law firm issued the legal notice?,Pk-Legal and Associates,Pk-Legal and Associates.,True,1|2|1,True,none,contract.pdf,1,in_text,34.66
+2,What is the exact PKR amount demanded in the notice?,NOT FOUND,NOT FOUND,True,2|2|1,True,none,contract.pdf,2,not_in_text,16.59
+3,Under which sections are Breach of Contract and Relief Demanded listed?,Section 2 (Breach of Contract) and Section 3 (Relief Demanded),"Breach of Contract is listed under section 2, and Relief Demanded is listed under section 3.",False,1-2|1|6-7,True,model_failure,contract.pdf,1-2,two_places,16.94
+4,How does the compliance deadline in contract.pdf compare to disputes.pdf?,NOT FOUND,SKIPPED,,,,skipped,contract.pdf; disputes.pdf,2,two_files,0.0
+5,"If a notice gives 7 days to comply and an extension adds 15 days, how many total days is that?",22 days,7 days + 15 days = 22 days.,True,7|2|6,True,none,contract.pdf,2,calc,16.61
+6,What is the subject of the legal notice?,Legal Notice for Breach of Contract,The subject of the legal notice is a breach of contract.,False,1|2|2,True,model_failure,contract.pdf,1,in_text,12.38
+7,What is the typical number of days given to fulfill contractual obligations after receiving the notice?,7-15 days,Typically 7-15 days.,True,2|7|6-7,True,none,contract.pdf,2,in_text,14.15
+8,Under which country's law does the client reserve the right to seek remedies and file suit?,Pakistani law,Pakistani law.,True,7-8|2|2,True,none,contract.pdf,2,in_text,14.92
+9,What two delivery methods are recommended to ensure proof of delivery?,registered mail or courier,Registered mail or courier.,True,2|2-3|2,True,none,contract.pdf,2,in_text,13.28
+10,What documents should be kept for future reference in legal proceedings according to Record Keeping?,"contract, communications, and the proof of delivery","According to Record Keeping, the following documents should be kept for future reference in legal proceedings:
+
+1. Contract
+2. Communications
+3. Proof of delivery",False,2|1|1-2,True,model_failure,contract.pdf,2,in_text,15.37
+11,What happens if the recipient fails to comply within the stipulated time according to Section 4?,file a lawsuit in the competent court of law without any further notice,"According to Section 4, if the recipient fails to comply within the stipulated time, it will compel the client to initiate appropriate legal proceedings against the recipient, including but not limited to filing a suit for breach of contract.",False,7|2|6-7,True,model_failure,contract.pdf,2,in_text,14.64
+12,What is the exact court name and city where the lawsuit will be filed?,NOT FOUND,NOT FOUND,True,1|2|7-8,True,none,contract.pdf,2,not_in_text,8.03
+13,What is the 30-day penalty interest rate mentioned in the notice?,NOT FOUND,NOT FOUND,True,2|7|7,True,none,contract.pdf,2,not_in_text,7.52
+14,How many PKR in court charges has the client already paid?,NOT FOUND,NOT FOUND,True,2|2|1,True,none,contract.pdf,2,not_in_text,10.87
+15,What is the exact date the original contract was signed?,NOT FOUND,NOT FOUND,True,1|6|1,True,none,contract.pdf,1,not_in_text,19.11
+16,Who is responsible for legal fees and court charges in both Section 3 and Section 4?,You,"In Section 3, it is stated that ""You will be held responsible for all costs incurred, including legal fees and court charges.""
+
+In Section 4, it is stated that ""You will bear the full responsibility for all legal costs and"" (no specific mention of court charges, but it implies that you are responsible for all legal costs).
+
+So, in both sections, it is the user who is responsible for legal fees and court charges.",True,5|3|2,True,none,contract.pdf,2,two_places,39.47
+17,"If damages are PKR 45,000, legal fees are PKR 12,500, and court charges are PKR 3,750, what is the total PKR owed?","61,250","To find the total PKR owed, add the damages, legal fees, and court charges:
+
+Damages: PKR 45,000
+Legal fees: PKR 12,500
+Court charges: PKR 3,750
+
+Total PKR owed: PKR 45,000 + PKR 12,500 + PKR 3,750 = PKR 61,250",True,2|1|2,True,none,contract.pdf,2,calc,32.43
+18,"If a breach claim is PKR 80,000 and legal fees add 15% on top, what is the total PKR amount?","92,000",NOT FOUND,False,2|1|1-2,True,model_failure,contract.pdf,2,calc,8.5
+19,"If the notice is received on January 20 and the recipient has 15 days to comply, what is the exact deadline date?",February 4,January 4.,False,2|7|6,True,model_failure,contract.pdf,2,calc,9.48
+20,"If a 15-day compliance window starts on February 24 in a non-leap year, what is the exact deadline date?",March 11,NOT FOUND,False,2|7|7,True,model_failure,contract.pdf,2,calc,7.71
+21,"If a notice is served on April 22 and gives 14 days to respond, what is the exact deadline date?",May 6,The exact deadline date would be May 6.,True,7|2|6,True,none,contract.pdf,2,calc,9.81
+22,"If a contract breach occurs on October 25 and a 12-day grace period applies, what is the exact deadline date?",November 6,NOT FOUND,False,7|6-7|6,False,retrieval_miss,contract.pdf,2,calc,13.14
+23,"If a 20-day compliance period starts on November 18, what is the exact deadline date?",December 8,NOT FOUND,False,2|7|6,True,model_failure,contract.pdf,2,calc,8.07
+24,"If total damages are PKR 125,000 and the client recovers 35% in an initial settlement, how much PKR is recovered?","43,750",NOT FOUND,False,1-2|2|2,True,model_failure,contract.pdf,2,calc,11.7
+25,"If legal fees are PKR 64,000 and a 12.5% tax is added, what is the total PKR payable?","72,000",NOT FOUND,False,2|2|1,True,model_failure,contract.pdf,2,calc,12.19
+26,"If four invoices are PKR 18,450, PKR 27,300, PKR 9,875, and PKR 41,225, what is their total sum in PKR?","96,850",NOT FOUND,False,2|3-4|3,True,model_failure,contract.pdf,2,calc,14.29
+27,"If damages of PKR 150,000 have three partial payments deducted—PKR 32,500, PKR 48,750, and PKR 19,250—how much PKR remains unpaid?","49,500",NOT FOUND,False,2|1-2|2,True,model_failure,contract.pdf,2,calc,12.8
+28,Where is InnoEnergy GmbH's registered office located?,"Albert-Nestler-Strasse 21, 76131 Karlsruhe, Germany","Albert-Nestler-Strasse 21, 76131 Karlsruhe, Germany",True,1|1-2|7-8,True,none,service_agreement.pdf,1,in_text,16.81
+29,How many days after delivery may the service provider assume Services were accepted if InnoEnergy GmbH does not reject them?,14 days,14 days.,True,3|1-2|1,True,none,service_agreement.pdf,3,in_text,16.64
+30,Within how many days following receipt of a qualifying invoice does InnoEnergy GmbH pay?,30 days,NOT FOUND,False,1|1-2|2,False,retrieval_miss,service_agreement.pdf,4,in_text,8.19
+31,On what date does the Service Agreement automatically end?,31.12.2020,31.12.2020.,True,6|4-5|7,True,none,service_agreement.pdf,6,in_text,13.57
+32,"Which country's law applies to the Service Agreement, and which city's competent court decides conflicts in the first instance?","German law; competent court in Karlsruhe, Germany","German law applies to this Agreement, and the competent court in Karlsruhe, Germany decides conflicts in the first instance.",False,1-2|7-8|7,True,model_failure,service_agreement.pdf,7,in_text,19.89
+33,How must Confidential Information be handled in the NDA if it is transmitted orally rather than in written form?,The Disclosing Party shall promptly provide writing indicating that such oral communication constituted Confidential Information.,"The Disclosing Party shall promptly provide writing of this Agreement and Receiving Party's duty to hold Confidential Information in confidence shall remain in effect until the Confidential Information no longer qualifies as a trade secret or until Disclosing Party sends Receiving Party written notice releasing Receiving Party from this Agreement, whichever occurs first.",False,1|1-2|1,True,model_failure,nda.pdf,1,in_text,31.44
+34,"Under Section 4 of the NDA, when does the Receiving Party's duty to hold Confidential Information in confidence end?","Until the Confidential Information no longer qualifies as a trade secret or until Disclosing Party sends Receiving Party written notice releasing Receiving Party, whichever occurs first.",NOT FOUND,False,1-2|1|1,True,model_failure,nda.pdf,1,in_text,13.62
+35,How can the NDA be amended according to Section 7?,In writing signed by both parties,NOT FOUND,False,6|1|7,False,retrieval_miss,nda.pdf,2,in_text,14.17
+36,"Who are the Landlord and Tenant, and what is the rental property address in the Rental Agreement?","Landlord is ABC Properties; Tenant is Silvia Mando; property is 9876 Cherry Avenue, Apartment 426","The Landlord is ABC Properties, and the Tenant is Silvia Mando. The rental property address is 9876 Cherry Avenue, Apartment 426.",False,1|3|1,True,model_failure,lease.pdf,1,in_text,18.73
+37,What is the monthly base rent and the security deposit amount in the Rental Agreement?,$685 per month base rent and $685 security deposit,The monthly base rent is $685. The security deposit amount is $685.,False,1|1|1,True,model_failure,lease.pdf,1,in_text,17.37
+38,What is the late fee structure if rent is not received prior to the 4th of the month?,$25 late fee plus an additional $5 per day for every day thereafter until the rent is paid,"$25 late fee, plus an additional $5 per day for every day thereafter until the rent is paid.",False,1|1|1,True,model_failure,lease.pdf,1,in_text,20.42
+39,Which utilities are the Landlord's responsibility under the Rental Agreement?,"Water, sewer, and garbage/trash disposal","Water and sewer, Garbage and trash disposal.",False,2|2|2,True,model_failure,lease.pdf,2,in_text,23.29
+40,What is the minimum cleaning fee if the rental property is not returned in its original state of cleanliness?,$200.00,$200.00.,True,1-2|1-2|1,True,none,lease.pdf,2,in_text,15.52
+41,What is the monthly pet-rent charge when permission is granted in the Rental Agreement?,$25 per month,$25,False,3|3|3,True,model_failure,lease.pdf,3,in_text,12.42
+42,What is the exact fee rate or total contract budget agreed with the service provider in the Service Agreement?,NOT FOUND,NOT FOUND,True,4-5|2|4,False,none,service_agreement.pdf,3,not_in_text,13.75
+43,What is the exact effective start date of the Service Agreement?,NOT FOUND,NOT FOUND,True,6|2|1-2,True,none,service_agreement.pdf,6,not_in_text,11.79
+44,What is the exact effective date and governing state law of the NDA?,NOT FOUND,NOT FOUND,True,1|6|6,True,none,nda.pdf,1,not_in_text,13.38
+45,What is the monetary liquidated damages penalty for breaching the NDA?,NOT FOUND,NOT FOUND,True,6|5|1,True,none,nda.pdf,1-2,not_in_text,10.68
+46,What is the exact date the lease signature block was signed at the bottom of page 3?,NOT FOUND,NOT FOUND,True,1|1|1,False,none,lease.pdf,3,not_in_text,11.96
+47,What is the monthly parking fee for a second vehicle in the Rental Agreement?,NOT FOUND,NOT FOUND,True,1|3|2,True,none,lease.pdf,2,not_in_text,13.6
+48,What is the governing arbitration seat or choice-of-law clause in the Rental Agreement?,NOT FOUND,NOT FOUND,True,1|1|2,True,none,lease.pdf,1-3,not_in_text,8.16
+49,"Under Article 9.1 of the Service Agreement, InnoEnergy GmbH may provide information to EU bodies during the term and for 4 years thereafter. If the agreement ends on 2020-12-31, what year does that 4-year post-term window end?",2024,2024.,True,1-2|7|7,True,none,service_agreement.pdf,6-7,calc,12.78
+50,"If a qualifying invoice for EUR 4,500 is received on 2025-03-01 and paid within the 30-day payment window in Article 2.4 of the Service Agreement, what is the exact payment deadline date?",2025-03-31,"According to Article 2.3, invoices that meet the specified criteria (rice per piece or unit, including VAT; reductions that are not included in the price; VAT tariff that has been applied; cost excluding VAT; date of payment in case of advance payment; and amount of VAT) are paid within 30 days following receipt.
+
+Since the invoice is received on 2025-03-01, the payment deadline date would be:
+
+2025-03-01 + 30 days = 2025-03-31",True,7|2|3-4,True,none,service_agreement.pdf,4,calc,31.39
+51,"Under Article 10.2 of the Service Agreement, InnoEnergy GmbH may terminate if force majeure lasts more than 30 days. If a force majeure event begins on 2025-04-10, on what date are 30 days completed?",2025-05-10,NOT FOUND,False,7|7|6,True,model_failure,service_agreement.pdf,7,calc,15.54
+52,"If an employee discloses a trade secret under seal in a lawsuit on 2025-05-01 and a court hearing is scheduled 20 days later, what is the date of the hearing?",2025-05-21,NOT FOUND,False,2|2|1-2,True,model_failure,nda.pdf,2,calc,13.0
+53,"If a Disclosing Party sends a written release notice on 2025-06-15 and requires return of tangible materials within 10 days of request, what is that 10-day date?",2025-06-25,NOT FOUND,False,1|7|1,True,model_failure,nda.pdf,1,calc,13.97
+54,"If a tenant pays rent 4 days late after the grace period (so 4 extra days at $5/day on top of the $25 base late fee), what is the total late fee?",45,$25 (base late fee) + $5/day x 4 days = $25 + $20 = $45,True,1|1|1-2,True,none,lease.pdf,1,calc,14.13
+55,"If a tenant pays the first month's rent ($685), the security deposit ($685), and the $25 monthly pet-rent charge together at move-in, what is the total amount?","1,395",$685 (first month's rent) + $685 (security deposit) + $25 (monthly pet-rent charge) = $1395,False,3|1|1,True,model_failure,lease.pdf,1-3,calc,15.68
+56,"Under Section 7 of the Rental Agreement, deductions must be returned within 60 days after vacating. If a tenant vacates on 2025-07-01, what is the 60-day return deadline date?",2025-08-30,"To find the 60-day return deadline date, we need to add 60 days to the vacating date of 2025-07-01.
+
+2025-07-01 + 60 days = 2025-08-31
+
+The 60-day return deadline date is 2025-08-31.",False,1-2|1|1,True,model_failure,lease.pdf,1,calc,32.36
+57,"Under Section 1 of the Rental Agreement, the fixed lease term ends on June 30, 2013, unless written notice is given at least 30 days prior to expiration. What date is 30 days prior to June 30, 2013?","May 31, 2013","To find the date 30 days prior to June 30, 2013, we need to subtract 30 days from June 30, 2013.
+
+June 30, 2013 - 30 days = May 31, 2013
+
+So, the date 30 days prior to June 30, 2013 is May 31, 2013.",True,1|1|7,True,none,lease.pdf,1,calc,25.08
+58,"If a tenant owes $685 monthly rent plus a $200.00 minimum cleaning fee, what is the total amount owed?",885,$885.00 ($685.00 + $200.00),True,1-2|1|1,True,none,lease.pdf,1-2,calc,14.15
+59,"How do both nda.pdf and service_agreement.pdf treat partnership, joint venture, or employment relationships between the parties?","Neither agreement creates a partnership, joint venture, or employment relationship between the parties",NOT FOUND,False,1|1-2|2,False,retrieval_miss,nda.pdf; service_agreement.pdf,2; 4,two_files,12.57
+60,Do both nda.pdf and service_agreement.pdf contain an explicit governing law and court jurisdiction clause?,"No; service_agreement.pdf specifies German law and the competent court in Karlsruhe, Germany, while nda.pdf has no governing law or court jurisdiction clause",NOT FOUND.,False,1|1-2|2,True,model_failure,nda.pdf; service_agreement.pdf,1-2; 7,two_files,5.86
+61,How do both nda.pdf and service_agreement.pdf handle amendments or written notice requirements?,"nda.pdf cannot be amended except in writing signed by both parties, and service_agreement.pdf requires notices in relation to the Agreement to be given in writing",NOT FOUND.,False,1|6|1-2,False,retrieval_miss,nda.pdf; service_agreement.pdf,2; 7,two_files,10.82
+62,How do lease.pdf and service_agreement.pdf handle automatic end/expiration or termination notice windows?,"lease.pdf ends June 30, 2013 and becomes month-to-month unless written notice is given at least 30 days prior; service_agreement.pdf ends automatically on 31.12.2020 and allows immediate termination if a curable breach is not remedied within 14 days of notice",NOT FOUND,False,1|6|4-5,False,retrieval_miss,lease.pdf; service_agreement.pdf,1; 6-7,two_files,10.05
+63,Compare how lease.pdf and nda.pdf treat written modifications or written notices.,"lease.pdf requires written notice at least 30 days before expiration to stop automatic renewal and written permission for pets or trailers; nda.pdf requires writing signed by both parties for amendments, written notice to release confidentiality duties, and written confirmation of oral disclosures",NOT FOUND,False,1|2|6,True,model_failure,lease.pdf; nda.pdf,1-3; 1-2,two_files,9.68
+64,Compare the fee and payment structures in lease.pdf and service_agreement.pdf.,"lease.pdf specifies concrete amounts ($685 monthly rent, $685 security deposit, $25 late fee + $5/day, $25 bad-check fee, $200 cleaning fee, $25 pet rent); service_agreement.pdf leaves fees as a blank placeholder and pays qualifying invoices within 30 days of receipt",NOT FOUND,False,1|4|1,True,model_failure,lease.pdf; service_agreement.pdf,1-3; 3-4,two_files,11.38
+65,Do lease.pdf and service_agreement.pdf both address liability or financial responsibility when obligations are breached?,"Yes; lease.pdf makes the tenant financially responsible for late fees, bad checks, cleaning/repairs, and breach consequences, while service_agreement.pdf caps liability (insured amounts for provider; fees due minus paid for InnoEnergy) with carve-outs for gross negligence, willful misconduct, and indemnities",NOT FOUND,False,3|2|6,False,retrieval_miss,lease.pdf; service_agreement.pdf,1-3; 6,two_files,14.31
+66,How do nda.pdf and service_agreement.pdf define or treat confidentiality?,nda.pdf protects commercial/utility information marked confidential or confirmed in writing after oral disclosure until no longer a trade secret or released in writing; service_agreement.pdf protects marked or reasonably confidential commercial/technical information while allowing disclosures to EU bodies during the term and 4 years after,NOT FOUND,False,1|6|5,False,retrieval_miss,nda.pdf; service_agreement.pdf,1; 5-7,two_files,7.8
+67,"Do any of lease.pdf, nda.pdf, or service_agreement.pdf explicitly specify a court city in the United States or Germany?","Yes; service_agreement.pdf names the competent court in Karlsruhe, Germany, while lease.pdf only gives a US mailing address (Anycity, USA) and nda.pdf names no city",NOT FOUND.,False,1-2|1|7-8,False,retrieval_miss,lease.pdf; nda.pdf; service_agreement.pdf,1; 1-2; 7,two_files,12.03
